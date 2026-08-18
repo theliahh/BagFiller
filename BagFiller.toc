@@ -1,0 +1,8 @@
+## Interface: 120100
+## Title: BagFiller
+## Notes: Split a stack of an item to fill every empty bag slot.
+## Author: Theliahh
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+
+BagFiller.lua
